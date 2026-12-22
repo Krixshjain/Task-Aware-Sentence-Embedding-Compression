@@ -2,7 +2,7 @@
 
 **Course Project — NLP with Deep Learning**
 
-**Team:** Sanyam Verma | Archit Jaju | Pushkar Kulkarni | Harjot Singh
+**Team:** Sanyam Verma | Archit Jaju | Pushkar Kulkarni | Harjot Singh | Krish Jain
 
 ---
 
