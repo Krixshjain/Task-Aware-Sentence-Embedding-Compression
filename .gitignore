@@ -1,0 +1,63 @@
+# ─── Python ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.so
+
+# ─── Virtual Environments ─────────────────────────────────────────────────────
+venv/
+.venv/
+env/
+.env
+ENV/
+
+# ─── Jupyter ──────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+
+# ─── Embeddings Cache (large .npy files) ──────────────────────────────────────
+embeddings/cache/
+
+# ─── Raw Data ─────────────────────────────────────────────────────────────────
+data/raw/
+
+# ─── Model Checkpoints ────────────────────────────────────────────────────────
+models/checkpoints/
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+
+# ─── Results — PNG figures, CSVs, and per-run metric JSONs are all committed ──
+# Plots are part of the deliverable — do NOT ignore results/plots/*.png
+
+# ─── HuggingFace Cache ────────────────────────────────────────────────────────
+.cache/
+~/.cache/huggingface/
+# HF datasets cache written locally
+datasets_cache/
+huggingface_cache/
+
+# ─── Logs ─────────────────────────────────────────────────────────────────────
+*.log
+logs/
+wandb/
+runs/
+mlruns/
+
+# ─── OS ───────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ─── IDE ──────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
